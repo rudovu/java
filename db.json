@@ -1,0 +1,43 @@
+{
+  "categories": [
+    { "id": 1, "name": "Điện thoại" },
+    { "id": 2, "name": "Laptop" },
+    { "id": 3, "name": "Máy tính bảng" },
+    { "id": 4, "name": "Phụ kiện" },
+    { "id": 5, "name": "Đồng hồ" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 14 Pro",
+      "categoryId": 1,
+      "image": "https://techbook.vn/techbook/public/media/2025/04/18/images/tong-hop-50-hinh-anh-iphone-15-moi-nhat-tren-thi-truong-hien-nay-01699258796.jpg",
+      "price": 25000000,
+      "description": "Điện thoại cao cấp của Apple"
+    },
+    {
+      "id": 2,
+      "name": "Samsung S23 Ultra",
+      "categoryId": 1,
+      "image": "https://techbook.vn/techbook/public/media/2025/04/18/images/tong-hop-50-hinh-anh-iphone-15-moi-nhat-tren-thi-truong-hien-nay-01699258796.jpg",
+      "price": 22000000,
+      "description": "Điện thoại flagship của Samsung"
+    },
+    {
+      "id": 3,
+      "name": "Laptop ASUS ROG",
+      "categoryId": 2,
+      "image": "https://techbook.vn/techbook/public/media/2025/04/18/images/tong-hop-50-hinh-anh-iphone-15-moi-nhat-tren-thi-truong-hien-nay-01699258796.jpg",
+      "price": 32000000,
+      "description": "Laptop gaming cấu hình mạnh"
+    },
+    {
+      "id": 4,
+      "name": "MacBook Air M2",
+      "categoryId": 2,
+      "image": "https://techbook.vn/techbook/public/media/2025/04/18/images/tong-hop-50-hinh-anh-iphone-15-moi-nhat-tren-thi-truong-hien-nay-01699258796.jpg",
+      "price": 28000000,
+      "description": "Laptop siêu nhẹ dành cho sinh viên"
+    }
+  ]
+}

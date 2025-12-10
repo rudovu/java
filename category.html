@@ -1,0 +1,22 @@
+<script>
+const cateId = new URLSearchParams(location.search).get("id");
+const API = "http://localhost:3000/products?categoryId=" + cateId;
+const list = document.getElementById("productList");
+
+fetch(API)
+  .then(r => r.json())
+  .then(data => {
+    list.innerHTML = data.map(p => `
+      <div class="col-4">
+        <div class="card mb-3">
+          <img src="${p.image}" class="card-img-top">
+          <div class="card-body">
+            <h5>${p.name}</h5>
+            <p>${p.price} $</p>
+            <a href="product-detail.html?id=${p.id}" class="btn btn-primary">Chi tiết</a>
+          </div>
+        </div>
+      </div>
+    `).join("");
+  });
+</script>
